@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">EduBridge — Learning after disruption</title>
+<desc id="desc">An open book becomes a bridge across two hills beneath a rising sun. Four stepping stones represent the four arithmetic skills.</desc>
+<defs>
+<linearGradient id="sky" x2="1" y2="0.4"><stop stop-color="#101e39"/><stop offset="1" stop-color="#193f56"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#8edbd0" opacity=".18"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#sky)"/>
+<rect x="620" y="12" width="560" height="310" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<path d="M65 65h36" stroke="#ffcf78" stroke-width="5"/>
+<text x="116" y="71" fill="#a6eee0" font-size="17" font-weight="700" letter-spacing="3">LEARNING RECOVERY</text>
+<text x="59" y="170" font-size="88" font-weight="700" letter-spacing="-4" fill="#fff">Edu<tspan fill="#69e1c7">Bridge</tspan></text>
+<text x="65" y="222" fill="#fff" font-size="27">Pick up where learning paused.</text>
+<text x="66" y="285" fill="#b3c9de" font-size="18">Arabic-first   ·   Offline   ·   Adaptive arithmetic practice</text>
+<circle cx="914" cy="169" r="107" fill="#ffd481" opacity=".09"/><circle cx="914" cy="169" r="83" fill="#ffd481"/>
+<path d="M643 244Q744 170 837 204T1013 195T1200 166V318Q1200 340 1178 340H643Z" fill="#215366"/>
+<path d="M572 340Q689 229 801 245T973 253T1200 211V318Q1200 340 1178 340Z" fill="#0d3046"/>
+<path d="M694 175Q806 145 912 202Q1018 145 1130 175L1130 219Q1018 192 912 246Q806 192 694 219Z" fill="#f6fff9"/>
+<path d="M694 197Q806 167 912 224Q1018 167 1130 197M912 202V246" stroke="#6dcabb" stroke-width="4" fill="none"/>
+<path d="M717 262V219M1107 262V219M717 269Q810 194 912 248Q1014 194 1107 269" fill="none" stroke="#69e1c7" stroke-width="9"/>
+<g fill="#78e6ce" stroke="#17344b" stroke-width="4"><circle cx="738" cy="126" r="24"/><circle cx="799" cy="88" r="24"/><circle cx="868" cy="61" r="24"/><circle cx="945" cy="48" r="24"/></g>
+<g font-size="31" fill="#122944" font-weight="bold" text-anchor="middle"><text x="738" y="137">+</text><text x="799" y="99">−</text><text x="868" y="72">×</text><text x="945" y="59">÷</text></g>
+</g></svg>
