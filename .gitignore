@@ -1,0 +1,12 @@
+# Local student records and SQLite journals
+*.sqlite*
+*.db
+*.db-*
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+.idea/
